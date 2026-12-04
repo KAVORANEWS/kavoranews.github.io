@@ -2,7 +2,8 @@
 
 **Independent reporting from the island to the world** — a full-stack editorial news platform and installable Progressive Web App (Android & Windows).
 
-- **Live Website (GitHub Pages):** [https://kavoranews.github.io/kavoranews/](https://kavoranews.github.io/kavoranews/)
+- **Live Website (GitHub Pages):** [https://kavoranews.github.io/](https://kavoranews.github.io/)
+- **GitHub Repository:** [https://github.com/KAVORANEWS/KAVORANEWS.github.io](https://github.com/KAVORANEWS/KAVORANEWS.github.io)
 - **Demo Editor Login:** `editor@kavoranews.com` / `kavora1234`
 
 ---
@@ -29,7 +30,7 @@ This repository includes **two seamlessly aligned targets**:
 1. **Full-Stack Server (`src/`, Next.js 16 App Router + PostgreSQL + Drizzle ORM):**
    - Server-rendered public pages, `httpOnly` cookie sessions (`scrypt` password hashing), REST API endpoints (`/api/articles`, `/api/categories`, `/api/comments`, `/api/bookmarks`, `/api/profile`, `/api/auth/*`, `/api/health`), and automatic PostgreSQL demo seeding (`src/db/seed.ts`).
 2. **GitHub Pages Edition (`pages-site/`, built by `scripts/build-pages.mjs`):**
-   - Automatically built and deployed via `.github/workflows/deploy-pages.yml` to GitHub Pages (`https://kavoranews.github.io/kavoranews/`).
+   - Automatically built and deployed via `.github/workflows/deploy-pages.yml` to GitHub Pages (`https://kavoranews.github.io/`).
    - Provides the complete KavoraNews reader + newsroom dashboard experience client-side with persistent `localStorage` storage and offline PWA shell.
 
 ---
@@ -65,5 +66,5 @@ node scripts/build-pages.mjs
 
 ## Installing KavoraNews on Android & Windows
 
-- **Android (Chrome):** Visit [https://kavoranews.github.io/kavoranews/](https://kavoranews.github.io/kavoranews/), tap the `⋮` menu, and select **Install app** / **Add to Home screen**.
+- **Android (Chrome):** Visit [https://kavoranews.github.io/](https://kavoranews.github.io/), tap the `⋮` menu, and select **Install app** / **Add to Home screen**.
 - **Windows (Microsoft Edge / Chrome):** Visit the site, click the **App available** install icon in the address bar, and pin **KavoraNews** to Start or your taskbar.
