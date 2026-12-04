@@ -1,0 +1,30 @@
+{
+  "name": "KavoraNews — Independent Newsroom",
+  "short_name": "KavoraNews",
+  "description": "Independent reporting from the island to the world. Read the news or manage the newsroom from any device.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f8f4ec",
+  "theme_color": "#11161f",
+  "categories": ["news", "magazines", "productivity"],
+  "icons": [
+    {
+      "src": "/icons/kavora-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/kavora-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    { "name": "Dashboard", "url": "/dashboard" },
+    { "name": "Latest stories", "url": "/#latest" }
+  ]
+}
